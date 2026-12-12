@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+work/
+output/
+facescrub/
+mica_input/
+*.jpg
+*.ply
+*.obj
+*.npy
+!docs/figures/*
